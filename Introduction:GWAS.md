@@ -16,6 +16,25 @@ To filter the data on the basis of marker call rate, run the following command u
 
 ```plink2 --bfile input_file --geno 0.02 --out output_file --cow --make-bed```
 
+### Filtering on the basis of MAF
+
+```plink2 --bfile input_file --maf 0.05 --out output_file --cow --make-bed```
+
+### FIltering on the basis of HWE
+
+```plink2 --bfile input_file --hwe 1e-6 --out output_file --cow --make-bed```
+
+### Filtering by LD
+
+```
+plink2 --bfile input_file --indep-pairwise 1500 150 0.7 --cow --out output_file_ld --make-bed
+
+##For generating LD report of pruned SNPs
+plink --bfile input_file --ld-snp-list pruned_ld_list --r2 --cow --out ld_report
+
+## Extracting the LD pruned SNPs
+plink2 --bfile input_file --extract output_file_ld.prune.in --out ld_pruned_snps --cow --make-bed
+
 # Links to the example headings above
 
 Link to the sample section: [Link Text](#sample-section).
