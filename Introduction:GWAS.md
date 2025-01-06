@@ -1,4 +1,4 @@
-# Example headings
+# Genome Wide Association Studies (GWAS)
 
 ## Sample Section
 
