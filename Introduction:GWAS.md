@@ -8,6 +8,7 @@ Quality control is a crucial step in genome-wide association studies (GWAS) to e
 
 ### Filtering by marker call rate
 To filter the markers on the basis of the call rate, run the following command using plink/plink2:
+
 ``` plink2 --bfile input_file --geno 0.02 --out output_file --cow --make-bed```
 
 TEXT 1
