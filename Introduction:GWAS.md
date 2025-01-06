@@ -35,6 +35,8 @@ plink --bfile input_file --ld-snp-list pruned_ld_list --r2 --cow --out ld_report
 ## Extracting the LD pruned SNPs
 plink2 --bfile input_file --extract output_file_ld.prune.in --out ld_pruned_snps --cow --make-bed
 
+```
+
 # Links to the example headings above
 
 Link to the sample section: [Link Text](#sample-section).
