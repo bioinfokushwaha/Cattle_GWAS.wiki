@@ -7,15 +7,14 @@ Genome-wide association studies (GWAS) seek to uncover links between genetic var
 Quality control is a crucial step in genome-wide association studies (GWAS) to ensure the accuracy and validity of findings. It involves addressing data issues such as missing genotypes, low-quality variants, and population outliers while applying stringent filters based on key metrics. For example, minor allele frequency (MAF) thresholds are used to exclude rare variants that may lack statistical power, while Hardy-Weinberg equilibrium (HWE) testing ensures that genotype frequencies align with expectations in the control population, highlighting potential genotyping errors. Additionally, linkage disequilibrium (LD) is considered to prevent redundancy from highly correlated variants. These quality control measures help minimize false-positive and false-negative results, ensuring that subsequent analyses are performed on reliable and biologically meaningful data. This rigor is essential for uncovering true genetic associations and understanding the genetic architecture of complex traits.
 
 ### Filtering by marker call rate
-To filter the markers on the basis of the call rate, run the following command using plink/plink2:
+To filter the data on the basis of marker call rate, run the following command using plink/plink2:
 
 ``` plink2 --bfile input_file --geno 0.02 --out output_file --cow --make-bed```
 
-TEXT 1
 
-## This heading is not unique in the file
+### Filtering by sample call rate
 
-TEXT 2
+```plink2 --bfile input_file --geno 0.02 --out output_file --cow --make-bed```
 
 # Links to the example headings above
 
