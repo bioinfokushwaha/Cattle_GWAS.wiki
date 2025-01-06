@@ -1,6 +1,7 @@
-# Genome Wide Association Studies (GWAS)
+# Genome Wide Association Studies
 
-## Sample Section
+## A brief Introduction
+Genome-wide association studies (GWAS) seek to uncover links between genetic variations and observable traits (phenotypes) by comparing allele frequencies across individuals with similar ancestral backgrounds but different traits. The main steps in a typical GWAS include genotyping, imputing missing genetic data, performing quality control checks, correcting for population structure, estimating heritability, conducting association analyses, annotating significant findings, and presenting and interpreting the results.
 
 ## This'll be a _Helpful_ Section About the Greek Letter Θ!
 A heading containing characters not allowed in fragments, UTF-8 characters, two consecutive spaces between the first and second words, and formatting.
