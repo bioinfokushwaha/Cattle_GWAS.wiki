@@ -3,8 +3,8 @@
 ## A brief Introduction
 Genome-wide association studies (GWAS) seek to uncover links between genetic variations and observable traits (phenotypes) by comparing allele frequencies across individuals with similar ancestral backgrounds but different traits. The main steps in a typical GWAS include genotyping, imputing missing genetic data, performing quality control checks, correcting for population structure, estimating heritability, conducting association analyses, annotating significant findings, and presenting and interpreting the results.
 
-## This'll be a _Helpful_ Section About the Greek Letter Θ!
-A heading containing characters not allowed in fragments, UTF-8 characters, two consecutive spaces between the first and second words, and formatting.
+## Quality Control in GWAS
+```Quality control is one of the important steps in GWAS```
 
 ## This heading is not unique in the file
 
